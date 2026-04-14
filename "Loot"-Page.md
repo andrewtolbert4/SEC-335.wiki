@@ -8,4 +8,4 @@ peregrin.took (wheel) | 28Peregrin | ssh | Hydra (Week 5)
 gandalf.grey | gandalfrockyou | ssh | JtR (Week 6)
 galadriel | galadrielarwen111 | ssh | JtR (Week 6)
 boromir | BoRomir2000Z | ssh | JtR (Week 6)
-
+peregrin.took | 1Tookie | ssh | (Week 7)
